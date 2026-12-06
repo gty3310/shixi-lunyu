@@ -1,0 +1,168 @@
+{
+  "bookId": "lunyu",
+  "title": "论语",
+  "packVersion": 1,
+  "files": [
+    {
+      "path": "audio/lunyu_01.mp3",
+      "role": "audio",
+      "size": 2317312,
+      "md5": "2e03ded131d52584d25eb502f7b5e82e",
+      "durationMs": 289580
+    },
+    {
+      "path": "audio/lunyu_02.mp3",
+      "role": "audio",
+      "size": 2650635,
+      "md5": "79984cdbcc72042a6599cd4963b95d24",
+      "durationMs": 331240
+    },
+    {
+      "path": "audio/lunyu_03.mp3",
+      "role": "audio",
+      "size": 3017394,
+      "md5": "6e8bab95798d699a866a2944065f05f2",
+      "durationMs": 377100
+    },
+    {
+      "path": "audio/lunyu_04.mp3",
+      "role": "audio",
+      "size": 2172698,
+      "md5": "b4c159abc0c8cac7fc57decc6cb04caf",
+      "durationMs": 271500
+    },
+    {
+      "path": "audio/lunyu_05.mp3",
+      "role": "audio",
+      "size": 3812143,
+      "md5": "c4a151ea78d915b276c3516024cb563a",
+      "durationMs": 476440
+    },
+    {
+      "path": "audio/lunyu_06.mp3",
+      "role": "audio",
+      "size": 3760734,
+      "md5": "b650bc16d4229011afccf1cee6508176",
+      "durationMs": 470020
+    },
+    {
+      "path": "audio/lunyu_07.mp3",
+      "role": "audio",
+      "size": 4039304,
+      "md5": "12439d93ad6d2b8c1cfcec242073fb73",
+      "durationMs": 504820
+    },
+    {
+      "path": "audio/lunyu_08.mp3",
+      "role": "audio",
+      "size": 2743422,
+      "md5": "75640b59fbda5a368738c8213ce92b98",
+      "durationMs": 342840
+    },
+    {
+      "path": "audio/lunyu_09.mp3",
+      "role": "audio",
+      "size": 3682785,
+      "md5": "29298859f7117b0ae063e5d8dac8735b",
+      "durationMs": 460260
+    },
+    {
+      "path": "audio/lunyu_10.mp3",
+      "role": "audio",
+      "size": 2951983,
+      "md5": "bff69bc1e517e170494a77c80ff08273",
+      "durationMs": 368920
+    },
+    {
+      "path": "audio/lunyu_11.mp3",
+      "role": "audio",
+      "size": 4482968,
+      "md5": "52cd16a2330beefd5d0a7d260cc9def9",
+      "durationMs": 560280
+    },
+    {
+      "path": "audio/lunyu_12.mp3",
+      "role": "audio",
+      "size": 4450994,
+      "md5": "74087f5ad433ae3a655813537d8d765f",
+      "durationMs": 556300
+    },
+    {
+      "path": "audio/lunyu_13.mp3",
+      "role": "audio",
+      "size": 4406272,
+      "md5": "098bc44d77708d472e55bb41dd513804",
+      "durationMs": 550710
+    },
+    {
+      "path": "audio/lunyu_14.mp3",
+      "role": "audio",
+      "size": 6055330,
+      "md5": "1e3cf0d358f4979e4e8ceb801e5ec749",
+      "durationMs": 756830
+    },
+    {
+      "path": "audio/lunyu_15.mp3",
+      "role": "audio",
+      "size": 4192068,
+      "md5": "c17a78f2a72cdf0d1bf733ebe9f0f01f",
+      "durationMs": 523920
+    },
+    {
+      "path": "audio/lunyu_16.mp3",
+      "role": "audio",
+      "size": 3698667,
+      "md5": "e1a46a0f243afd5e695011b9c68e53e0",
+      "durationMs": 462250
+    },
+    {
+      "path": "audio/lunyu_17.mp3",
+      "role": "audio",
+      "size": 4561962,
+      "md5": "6e65d0ca07c67ee9bf32037009021c25",
+      "durationMs": 570150
+    },
+    {
+      "path": "audio/lunyu_18.mp3",
+      "role": "audio",
+      "size": 2753035,
+      "md5": "e1e8fc0d826b491701e3efc17aba6041",
+      "durationMs": 344040
+    },
+    {
+      "path": "audio/lunyu_19.mp3",
+      "role": "audio",
+      "size": 3624062,
+      "md5": "6c500d487dd09de049164f4f3cc5b684",
+      "durationMs": 452920
+    },
+    {
+      "path": "audio/lunyu_20.mp3",
+      "role": "audio",
+      "size": 1631650,
+      "md5": "0a6d792b7ceac3ab9f09a7f79ce940d0",
+      "durationMs": 203881
+    },
+    {
+      "path": "content/lunyu.json",
+      "role": "content",
+      "size": 668786,
+      "md5": "3fd8670cb1e0499d9c375a8f65b07409",
+      "durationMs": null
+    },
+    {
+      "path": "srt/lunyu-sentences-simplified.srt",
+      "role": "srt-simplified",
+      "size": 122699,
+      "md5": "bea413bd1df68173c26f4ce8fe463d9f",
+      "durationMs": null
+    },
+    {
+      "path": "srt/lunyu-sentences-traditional.srt",
+      "role": "srt-traditional",
+      "size": 122693,
+      "md5": "91223622275cb8af9f535bc51b4c47fa",
+      "durationMs": null
+    }
+  ]
+}
